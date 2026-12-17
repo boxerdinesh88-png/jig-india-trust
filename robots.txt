@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://boxerdinesh88-png.github.io/jig-india-trust/sitemap.xml
